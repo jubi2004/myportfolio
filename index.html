@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Mohamed Jubair | Java Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══ LOADER ═══ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">MJ</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ═══ CURSOR ═══ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">MJ<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="https://drive.google.com/file/d/1iOL-Tm4q39YeXZ5W9kipfAhha1G_eMb4/view?usp=drive_link" download class="btn-nav-resume">
+            <i class="fa fa-download"></i> Resume
+          </a>
+        </li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ═══ HOME ═══ -->
+  <section id="home" class="hero-section">
+    <canvas id="particles"></canvas>
+    <div class="hero-blob blob1"></div>
+    <div class="hero-blob blob2"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting"><span class="wave">👋</span> Hello, I'm</p>
+        <h1 class="hero-name">M Mohamed<br /><span>Jubair</span></h1>
+        <div class="hero-typed-wrap">
+          <span class="typed-prefix">I'm a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Motivated Java Developer fresher with hands-on internship experience, hackathon wins, and a passion for building things that work beautifully.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View My Work <i class="fa fa-arrow-right"></i></a>
+          <a href="#contact" class="btn-secondary">Hire Me</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://linkedin.com/in/jubairmohamed/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/jubi2004" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://leetcode.com/u/a31ePxcmKV/" target="_blank" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+          <a href="https://mohamedjubairportfolio.netlify.app/" target="_blank" aria-label="Portfolio"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-ring">
+          <div class="profile-img">
+            <div class="profile-placeholder">
+              <img src="IMG_9790.JPG.jpeg" alt="Mohamed Jubair" style="width:100%;height:100%;object-fit:cover;" />
+            </div>
+          </div>
+          <svg class="ring-svg" viewBox="0 0 300 300">
+            <circle cx="150" cy="150" r="140" class="ring-track"/>
+            <circle cx="150" cy="150" r="140" class="ring-progress"/>
+          </svg>
+        </div>
+        <div class="hero-badge badge1"><i class="fab fa-java"></i> Java Dev</div>
+        <div class="hero-badge badge2"><i class="fas fa-trophy"></i> Hackathon</div>
+        <div class="hero-badge badge3"><i class="fas fa-certificate"></i> Certified</div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down-arrow">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Who I Am</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <div class="about-avatar">
+            <div class="about-avatar-inner">MJ</div>
+          </div>
+          <div class="about-info">
+            <table class="info-table">
+              <tr><td class="info-label">Name</td><td>M Mohamed Jubair</td></tr>
+              <tr><td class="info-label">Email</td><td><a href="mailto:mohamedjubairm23@gmail.com">mohamedjubairm23@gmail.com</a></td></tr>
+              <tr><td class="info-label">Phone</td><td>+91 7010785795</td></tr>
+              <tr><td class="info-label">Location</td><td>Madurai, Tamil Nadu</td></tr>
+              <tr><td class="info-label">Degree</td><td>B.Tech CSBS, 2026</td></tr>
+              <tr><td class="info-label">CGPA</td><td>7.76 / 10.00</td></tr>
+              <tr><td class="info-label">Status</td><td><span class="status-badge">Open to Work</span></td></tr>
+            </table>
+            <a href="https://drive.google.com/file/d/1iOL-Tm4q39YeXZ5W9kipfAhha1G_eMb4/view?usp=drive_link" download class="btn-primary" style="margin-top:1.5rem;display:inline-flex;align-items:center;gap:.5rem">
+              <i class="fa fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+
+        <div class="about-right reveal" style="transition-delay:.15s">
+          <h3 class="about-sub">Professional Summary</h3>
+          <p class="about-desc">
+            Motivated <strong>Java Developer fresher</strong> with hands-on experience in Core Java, OOP principles, SQL, and web technologies (HTML5, CSS3). Certified in Java Programming with real-world internship experience at <strong>Wizinoa</strong>, where I debugged backend Java logic, built responsive UI components, and collaborated in an agile team using Git.
+          </p>
+          <p class="about-desc" style="margin-top:1rem">
+            I developed and deployed a full e-commerce web application (<strong>LUXE</strong>) using HTML, CSS, JavaScript, and Netlify. I love participating in hackathons and building real-world projects.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-num" data-count="2">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" data-count="2">0</span>
+              <span class="stat-label">Hackathons</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" data-count="2">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" data-count="1">0</span>
+              <span class="stat-label">Internship</span>
+            </div>
+          </div>
+
+          <h3 class="about-sub" style="margin-top:2rem">Education Timeline</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2022 – 2026</span>
+                <h4>B.Tech – Computer Science &amp; Business Systems</h4>
+                <p>PSNA College of Engineering and Technology, Dindigul &nbsp;·&nbsp; CGPA: 7.76</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2021 – 2022</span>
+                <h4>Higher Secondary (12th)</h4>
+                <p>St. Britto Higher Secondary School, Madurai &nbsp;·&nbsp; 77.33%</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2019 – 2020</span>
+                <h4>Secondary (10th)</h4>
+                <p>Seventh-Day Adventist Matriculation HSS, Madurai &nbsp;·&nbsp; 75.4%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I Know</p>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="skills-wrapper">
+        <div class="skills-bars reveal">
+          <h3 class="skills-group-title">Core Proficiency</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-info"><span>Java</span><span>80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-info"><span>HTML5 &amp; CSS3</span><span>85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-info"><span>JavaScript (Fundamentals)</span><span>50%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="50"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-info"><span>SQL / MySQL</span><span>75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-info"><span>OOP Principles</span><span>82%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-info"><span>Git &amp; GitHub</span><span>75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+          </div>
+        </div>
+
+        <div class="skills-tags-col reveal" style="transition-delay:.15s">
+          <h3 class="skills-group-title">All Technologies</h3>
+          <div class="skills-category">
+            <p class="cat-label"><i class="fas fa-code"></i> Languages</p>
+            <div class="tag-cloud">
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">JavaScript Fundamentals</span>
+            </div>
+          </div>
+          <div class="skills-category">
+            <p class="cat-label"><i class="fab fa-html5"></i> Web</p>
+            <div class="tag-cloud">
+              <span class="skill-chip">HTML5</span>
+              <span class="skill-chip">CSS3</span>
+              <span class="skill-chip">Flexbox</span>
+              <span class="skill-chip">CSS Grid</span>
+              <span class="skill-chip">Responsive Design</span>
+            </div>
+          </div>
+          <div class="skills-category">
+            <p class="cat-label"><i class="fas fa-brain"></i> Concepts</p>
+            <div class="tag-cloud">
+              <span class="skill-chip">OOP</span>
+              <span class="skill-chip">Core Java</span>
+            </div>
+          </div>
+          <div class="skills-category">
+            <p class="cat-label"><i class="fas fa-tools"></i> Tools</p>
+            <div class="tag-cloud">
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">GitHub</span>
+              <span class="skill-chip">VS Code</span>
+              <span class="skill-chip">Netlify</span>
+              <span class="skill-chip">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I've Built</p>
+        <h2 class="section-title">Projects &amp; <span>Experience</span></h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-img project-img-1">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/jubi2004" target="_blank" class="p-link"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-num">01</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tag-row">
+              <span class="project-cat">Web App</span>
+            </div>
+            <h3>LUXE E-Commerce Website</h3>
+            <p>A fully responsive e-commerce platform with CSS Grid &amp; Flexbox. Features product listing, shopping cart, wishlist, and auth pages. Deployed on Netlify with Git version control.</p>
+            <div class="project-techs">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>Netlify</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal" style="transition-delay:.1s">
+          <div class="project-img project-img-2">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/jubi2004" target="_blank" class="p-link"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-num">02</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tag-row">
+              <span class="project-cat">IoT</span>
+            </div>
+            <h3>IoT Car Parking with Facial Recognition</h3>
+            <p>Smart car parking system using facial recognition and passcode verification. Arduino UNO + buzzer alert system — reduced parking time by <strong>30%</strong> through automation.</p>
+            <div class="project-techs">
+              <span>IoT</span><span>Arduino UNO</span><span>Facial Recognition</span><span>Embedded</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Internship -->
+      <div class="internship-block reveal" style="transition-delay:.2s">
+        <div class="intern-left">
+          <div class="intern-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="intern-connector"></div>
+        </div>
+        <div class="intern-right">
+          <div class="intern-header">
+            <div>
+              <span class="intern-label">Internship</span>
+              <h3>Full Stack Developer Intern</h3>
+              <p class="intern-company"><i class="fas fa-building"></i> Wizinoa</p>
+            </div>
+            <span class="intern-duration"><i class="far fa-calendar"></i> June – July 2025</span>
+          </div>
+          <ul class="intern-list">
+            <li>Built and styled responsive UI components using HTML &amp; CSS ensuring cross-device compatibility.</li>
+            <li>Identified and resolved backend logic errors in Core Java, improving application stability.</li>
+            <li>Collaborated in an agile team using Git — managing branches and raising pull requests.</li>
+            <li>Gained end-to-end SDLC exposure: from requirement understanding to testing, debugging, and deployment.</li>
+          </ul>
+          <div class="intern-techs">
+            <span>HTML</span><span>CSS</span><span>Core Java</span><span>Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ACHIEVEMENTS ═══ -->
+  <section id="achievements" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Milestones</p>
+        <h2 class="section-title">Achievements &amp; <span>Certifications</span></h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="ach-card reveal">
+          <div class="ach-glow"></div>
+          <div class="ach-icon-wrap"><i class="fas fa-trophy"></i></div>
+          <div class="ach-body">
+            <span class="ach-badge">🏆 Winner</span>
+            <h4>Top 10 Finalist — Hack Hustle</h4>
+            <p>24-Hour Hackathon</p>
+            <p class="ach-org">Saveetha Engineering College</p>
+          </div>
+        </div>
+
+        <div class="ach-card reveal" style="transition-delay:.1s">
+          <div class="ach-glow"></div>
+          <div class="ach-icon-wrap silver"><i class="fas fa-medal"></i></div>
+          <div class="ach-body">
+            <span class="ach-badge">🥈 Runner Up</span>
+            <h4>Runner Up — Nebula Nest</h4>
+            <p>24-Hour Hackathon</p>
+            <p class="ach-org">M.Kumarasamy College of Engineering</p>
+          </div>
+        </div>
+
+        <div class="ach-card reveal" style="transition-delay:.15s">
+          <div class="ach-glow"></div>
+          <div class="ach-icon-wrap java"><i class="fab fa-java"></i></div>
+          <div class="ach-body">
+            <span class="ach-badge">📜 Certified</span>
+            <h4>Java Programming Certification</h4>
+            <p>Core Java &amp; OOP Principles</p>
+            <p class="ach-org">Certified Course</p>
+          </div>
+        </div>
+
+        <div class="ach-card reveal" style="transition-delay:.2s">
+          <div class="ach-glow"></div>
+          <div class="ach-icon-wrap web"><i class="fab fa-html5"></i></div>
+          <div class="ach-body">
+            <span class="ach-badge">📜 Certified</span>
+            <h4>HTML &amp; CSS Certification</h4>
+            <p>Modern Web Technologies</p>
+            <p class="ach-org">Certified Course</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <h3>Let's work together!</h3>
+          <p>I'm actively looking for opportunities as a Java Developer or Full-Stack fresher. Drop me a message and I'll respond promptly.</p>
+
+          <div class="contact-cards">
+            <a href="mailto:mohamedjubairm23@gmail.com" class="contact-card">
+              <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="cc-label">Email</span>
+                <span class="cc-value">mohamedjubairm23@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:7010785795" class="contact-card">
+              <div class="cc-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="cc-label">Phone</span>
+                <span class="cc-value">+91 7010785795</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/jubairmohamed/" target="_blank" class="contact-card">
+              <div class="cc-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="cc-label">LinkedIn</span>
+                <span class="cc-value">jubairmohamed</span>
+              </div>
+            </a>
+            <a href="https://github.com/jubi2004" target="_blank" class="contact-card">
+              <div class="cc-icon github-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="cc-label">GitHub</span>
+                <span class="cc-value">jubi2004</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal" style="transition-delay:.15s">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Your Name</label>
+                <input type="text" id="fname" placeholder="Jane Smith" />
+                <span class="form-err" id="nameErr">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="femail">Email Address</label>
+                <input type="email" id="femail" placeholder="jane@company.com" />
+                <span class="form-err" id="emailErr">Please enter a valid email.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" placeholder="Job Opportunity / Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Message</label>
+              <textarea id="fmessage" rows="5" placeholder="Tell me about the opportunity..."></textarea>
+              <span class="form-err" id="msgErr">Please enter a message (min 10 chars).</span>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">MJ<span>.</span></div>
+      <p class="footer-copy">Designed &amp; Developed by <strong>M Mohamed Jubair</strong></p>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/jubairmohamed/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/jubi2004" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://leetcode.com/u/a31ePxcmKV/" target="_blank"><i class="fas fa-code"></i></a>
+        <a href="mailto:mohamedjubairm23@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ BACK TO TOP ═══ -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
